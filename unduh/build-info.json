@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.39",
+  "versi": "1.0.40",
   "catatan": "Pembaruan RAPS STAR:\n• Panel Manager dan Panel Admin kini muncul di tab Saya setelah dikirim dari panel developer.\n• Dialog pembaruan menampilkan unduhan kecil otomatis setiap ada versi baru.",
-  "ukuran_apk": 57267609,
-  "sha256_apk": "d3533f4d005091eb562d88eeca388ad0d3859db0b0132a31dac047dffa2753c5",
+  "ukuran_apk": 57269875,
+  "sha256_apk": "b73211ea23637318ecf42ea7c86883ac98cbf75ded102489881be28c4452ecc6",
   "abis": {
     "arm64": {
-      "ukuran": 57267609,
-      "sha256": "d3533f4d005091eb562d88eeca388ad0d3859db0b0132a31dac047dffa2753c5"
+      "ukuran": 57269875,
+      "sha256": "b73211ea23637318ecf42ea7c86883ac98cbf75ded102489881be28c4452ecc6"
     },
     "armv7": {
-      "ukuran": 55418761,
-      "sha256": "73a2c51d06cbe99386e2749427dd8ef158ac722a13ebcbb88d700486c4114b32"
+      "ukuran": 55421027,
+      "sha256": "a6803f3422c47a9a4ec0db4f54359ecde11970fed482c5a5ec22e2200054be7a"
     },
     "universal": {
-      "ukuran": 75683582,
-      "sha256": "61f3e3eca185ae460399159053681ba5a1f91466d073de369402ecc5bdd8aa61"
+      "ukuran": 75685859,
+      "sha256": "9a743cfe6cf377b120dbbae024c7524d2bc38a91dde694bca8e047a957fa6a16"
     }
   }
 }
