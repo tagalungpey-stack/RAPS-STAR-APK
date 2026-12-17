@@ -1,4 +1,3 @@
 Pembaruan RAPS STAR:
-• Customer Service sekarang langsung tersambung ke akun pemilik, jadi pesan pengguna masuk ke akun kamu.
-• Baru: menu Kirim Pengumuman Resmi yang hanya muncul di akun pemilik, lengkap dengan judul, isi, foto, dan pilihan sematkan.
-• Pengumuman kiriman akun kamu tampil di tab Pesan semua pengguna, dan bisa dihapus dari layar yang sama.
+• Akun pemilik kini hanya fedli840@gmail.com. Akun bangexx01@gmail.com tidak lagi diakui sebagai owner, jadi tidak memakai ID 100001 dan tidak bisa membuka menu khusus pemilik.
+• Customer Service, menu Kirim Pengumuman Resmi, dan tanda owner otomatis mengikuti akun pemilik yang baru.
