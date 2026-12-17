@@ -1,3 +1,3 @@
 Pembaruan RAPS STAR:
-• Store menambah item baru: ID Level 4 (lencana animasi SVGA), 1.000 coin untuk 30 hari.
-• ID Level 9 tetap tersedia 1.500 coin untuk 30 hari.
+• Store menambah item baru: ID Level 7 (lencana animasi SVGA), 1.250 coin untuk 30 hari.
+• Tersedia juga ID Level 4 (1.000 coin) dan ID Level 9 (1.500 coin), semua 30 hari.
