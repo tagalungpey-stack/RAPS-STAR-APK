@@ -1,4 +1,5 @@
 Pembaruan RAPS STAR:
-• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.
-• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.
-• Harga 700 sampai 1.500 coin untuk 30 hari.
+• Store punya kategori baru ID Khusus: ID pendek dalam kapsul gradasi dengan piringan level di sampingnya.
+• ID yang dibeli langsung terpasang di profilmu.
+• Kapsul ID mengikuti pengaturan panel: warna, radius, tinggi, ukuran angka, dan efek kilau.
+• Piringan ID Level 1 sampai 9 semuanya animasi SVGA.

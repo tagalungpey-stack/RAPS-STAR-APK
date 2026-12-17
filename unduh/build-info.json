@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "versi": "1.0.69",
-  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
+  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Khusus: ID pendek dalam kapsul gradasi dengan piringan level di sampingnya.\n• ID yang dibeli langsung terpasang di profilmu.\n• Kapsul ID mengikuti pengaturan panel: warna, radius, tinggi, ukuran angka, dan efek kilau.\n• Piringan ID Level 1 sampai 9 semuanya animasi SVGA.",
   "ukuran_apk": 57488816,
   "sha256_apk": "c2eed3d9a8f37264291fc5988d267b0917b7c2a6eb45e4b5336a292fd596b287",
   "abis": {
