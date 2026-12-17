@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.53",
+  "versi": "1.0.54",
   "catatan": "Pembaruan RAPS STAR:\n• Customer Service sekarang langsung tersambung ke akun pemilik, jadi pesan pengguna masuk ke akun kamu.\n• Baru: menu Kirim Pengumuman Resmi yang hanya muncul di akun pemilik, lengkap dengan judul, isi, foto, dan pilihan sematkan.\n• Pengumuman kiriman akun kamu tampil di tab Pesan semua pengguna, dan bisa dihapus dari layar yang sama.",
-  "ukuran_apk": 57309211,
-  "sha256_apk": "9a95112e51e4d3bda0b2a3ad03b423dc104449eaa13fa600e2c03fc870c49109",
+  "ukuran_apk": 57309389,
+  "sha256_apk": "f0dfa3e11f7c9ccefae9ce91908fd43e59793f77c390811cf4d678e41e89d589",
   "abis": {
     "arm64": {
-      "ukuran": 57309211,
-      "sha256": "9a95112e51e4d3bda0b2a3ad03b423dc104449eaa13fa600e2c03fc870c49109"
+      "ukuran": 57309389,
+      "sha256": "f0dfa3e11f7c9ccefae9ce91908fd43e59793f77c390811cf4d678e41e89d589"
     },
     "armv7": {
-      "ukuran": 55460375,
-      "sha256": "850033107032da8a8dc7b1c5271a9142c3ad0a9fb31e0640571a7b29c4988b48"
+      "ukuran": 55460535,
+      "sha256": "fe579ed0eccde1d5a9fc33a084661dcd6becc3a157504f0770a234c4321208c0"
     },
     "universal": {
-      "ukuran": 75725199,
-      "sha256": "b8c71f6991e63fc4b0a167d817315800c373da235034fbc614402de7b115b719"
+      "ukuran": 75725367,
+      "sha256": "14065159788aca779c27826f360466d3026dc060358b07be621d2b3228db3de0"
     }
   }
 }
