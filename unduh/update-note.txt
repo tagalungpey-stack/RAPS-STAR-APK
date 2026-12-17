@@ -1,3 +1,4 @@
 Pembaruan RAPS STAR:
-• Akun pemilik kini hanya fedli840@gmail.com. Akun bangexx01@gmail.com tidak lagi diakui sebagai owner, jadi tidak memakai ID 100001 dan tidak bisa membuka menu khusus pemilik.
-• Customer Service, menu Kirim Pengumuman Resmi, dan tanda owner otomatis mengikuti akun pemilik yang baru.
+• Top up DANA kini otomatis tertuju ke nomor 087739458896 (Raps store): tekan Bayar lewat DANA, nomor tersalin, DANA terbuka.
+• Top up QRIS memakai QRIS Raps store (NMID ID1026661482814), bisa discan atau disimpan ke galeri.
+• Akun pemilik hanya fedli840@gmail.com.
