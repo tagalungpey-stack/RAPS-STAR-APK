@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.59",
-  "catatan": "Pembaruan RAPS STAR:\n• Store menambah item baru: ID Level 4 (lencana animasi SVGA), 1.000 coin untuk 30 hari.\n• ID Level 9 tetap tersedia 1.500 coin untuk 30 hari.",
-  "ukuran_apk": 57469060,
-  "sha256_apk": "d3fd49d4876094ac5fa3b1f69c1013cc028d32b3b11e0408d3432ad06d37c1db",
+  "versi": "1.0.60",
+  "catatan": "Pembaruan RAPS STAR:\n• Store menambah item baru: ID Level 7 (lencana animasi SVGA), 1.250 coin untuk 30 hari.\n• Tersedia juga ID Level 4 (1.000 coin) dan ID Level 9 (1.500 coin), semua 30 hari.",
+  "ukuran_apk": 57469307,
+  "sha256_apk": "5765def87fec88f844f11820b671d1b30efda4d5ac17ff5a3c7407968a506588",
   "abis": {
     "arm64": {
-      "ukuran": 57469060,
-      "sha256": "d3fd49d4876094ac5fa3b1f69c1013cc028d32b3b11e0408d3432ad06d37c1db"
+      "ukuran": 57469307,
+      "sha256": "5765def87fec88f844f11820b671d1b30efda4d5ac17ff5a3c7407968a506588"
     },
     "armv7": {
-      "ukuran": 55620205,
-      "sha256": "429fc0b6baf4a789d5a7e956e6c0347ef4ac9527402f7fb0f42e60913546cb97"
+      "ukuran": 55620449,
+      "sha256": "7a40ae907a19f34e10bb880ceaedaea97a830e91b00ddd071d81d4517252447f"
     },
     "universal": {
-      "ukuran": 75885051,
-      "sha256": "1c62c9bd172b9fd77d9ef84781192dd4042052330064f159bbc65f80cd233d7f"
+      "ukuran": 75885281,
+      "sha256": "407b76c7f21bf2f245164c753755199c39683c2b5c87f4a775cffcc031af98f7"
     }
   }
 }
