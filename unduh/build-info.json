@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.58",
-  "catatan": "Pembaruan RAPS STAR:\n• Store punya item baru: ID Level 9 (lencana animasi SVGA), harga 1.500 coin untuk 30 hari, langsung bisa dibeli tanpa menunggu panel.\n• Asetnya di https://tagalungpey-stack.github.io/RAPS-STAR-APK/aset/idlvl9.svga",
-  "ukuran_apk": 57469051,
-  "sha256_apk": "cc011f9624ba4dfb369b783fe7b42dc40272c6b2565d6123d15a80e4a51da21f",
+  "versi": "1.0.59",
+  "catatan": "Pembaruan RAPS STAR:\n• Store menambah item baru: ID Level 4 (lencana animasi SVGA), 1.000 coin untuk 30 hari.\n• ID Level 9 tetap tersedia 1.500 coin untuk 30 hari.",
+  "ukuran_apk": 57469060,
+  "sha256_apk": "d3fd49d4876094ac5fa3b1f69c1013cc028d32b3b11e0408d3432ad06d37c1db",
   "abis": {
     "arm64": {
-      "ukuran": 57469051,
-      "sha256": "cc011f9624ba4dfb369b783fe7b42dc40272c6b2565d6123d15a80e4a51da21f"
+      "ukuran": 57469060,
+      "sha256": "d3fd49d4876094ac5fa3b1f69c1013cc028d32b3b11e0408d3432ad06d37c1db"
     },
     "armv7": {
-      "ukuran": 55620199,
-      "sha256": "7aa354ad8ccc560d301e5af51f6beacd586cd2394cd323588cddcb0d5b309d4f"
+      "ukuran": 55620205,
+      "sha256": "429fc0b6baf4a789d5a7e956e6c0347ef4ac9527402f7fb0f42e60913546cb97"
     },
     "universal": {
-      "ukuran": 75885024,
-      "sha256": "0946da810d0d091b655b0f15a11535d6afc3d60b10242a2ddfb94f74a3ecd523"
+      "ukuran": 75885051,
+      "sha256": "1c62c9bd172b9fd77d9ef84781192dd4042052330064f159bbc65f80cd233d7f"
     }
   }
 }
