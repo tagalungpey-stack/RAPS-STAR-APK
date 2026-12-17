@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.56",
-  "catatan": "Pembaruan RAPS STAR:\n• Akun pemilik kini hanya fedli840@gmail.com. Akun bangexx01@gmail.com tidak lagi diakui sebagai owner, jadi tidak memakai ID 100001 dan tidak bisa membuka menu khusus pemilik.\n• Customer Service, menu Kirim Pengumuman Resmi, dan tanda owner otomatis mengikuti akun pemilik yang baru.",
-  "ukuran_apk": 57309217,
-  "sha256_apk": "3f9d59dd666bd50045fd291fc676d17d412d7f0af8daf11651453c02c7f913ea",
+  "versi": "1.0.57",
+  "catatan": "Pembaruan RAPS STAR:\n• Top up DANA kini otomatis tertuju ke nomor 087739458896 (Raps store): tekan Bayar lewat DANA, nomor tersalin, DANA terbuka.\n• Top up QRIS memakai QRIS Raps store (NMID ID1026661482814), bisa discan atau disimpan ke galeri.\n• Akun pemilik hanya fedli840@gmail.com.",
+  "ukuran_apk": 57468537,
+  "sha256_apk": "656676fb3ad06a8429fe1228958d38f985bcfda498c780c3685419de8df6f140",
   "abis": {
     "arm64": {
-      "ukuran": 57309217,
-      "sha256": "3f9d59dd666bd50045fd291fc676d17d412d7f0af8daf11651453c02c7f913ea"
+      "ukuran": 57468537,
+      "sha256": "656676fb3ad06a8429fe1228958d38f985bcfda498c780c3685419de8df6f140"
     },
     "armv7": {
-      "ukuran": 55460366,
-      "sha256": "fa68e4dcf22108d521540b5cae241b0e1a5d6cc44c09ec140b0b2710d5511471"
+      "ukuran": 55619687,
+      "sha256": "73d1627af633eb9c89faa047910c0e116b48224b21ee54a6bc5c26276aea5460"
     },
     "universal": {
-      "ukuran": 75725197,
-      "sha256": "eefda98c3f99638025fc5f7af37c456c524fb87e737214e809a22f2a704b10f2"
+      "ukuran": 75884517,
+      "sha256": "4c67193858ddcf53367c236e2998e535cccae46f45a36f9d75a903a8cd69670b"
     }
   }
 }
