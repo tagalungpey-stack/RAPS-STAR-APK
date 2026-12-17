@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.55",
-  "catatan": "Pembaruan RAPS STAR:\n• Customer Service sekarang langsung tersambung ke akun pemilik, jadi pesan pengguna masuk ke akun kamu.\n• Baru: menu Kirim Pengumuman Resmi yang hanya muncul di akun pemilik, lengkap dengan judul, isi, foto, dan pilihan sematkan.\n• Pengumuman kiriman akun kamu tampil di tab Pesan semua pengguna, dan bisa dihapus dari layar yang sama.",
-  "ukuran_apk": 57309264,
-  "sha256_apk": "100b8570e25b10453aa6c09adf5b6391ad6890b7b657b6dee87e3604ccac62e2",
+  "versi": "1.0.56",
+  "catatan": "Pembaruan RAPS STAR:\n• Akun pemilik kini hanya fedli840@gmail.com. Akun bangexx01@gmail.com tidak lagi diakui sebagai owner, jadi tidak memakai ID 100001 dan tidak bisa membuka menu khusus pemilik.\n• Customer Service, menu Kirim Pengumuman Resmi, dan tanda owner otomatis mengikuti akun pemilik yang baru.",
+  "ukuran_apk": 57309217,
+  "sha256_apk": "3f9d59dd666bd50045fd291fc676d17d412d7f0af8daf11651453c02c7f913ea",
   "abis": {
     "arm64": {
-      "ukuran": 57309264,
-      "sha256": "100b8570e25b10453aa6c09adf5b6391ad6890b7b657b6dee87e3604ccac62e2"
+      "ukuran": 57309217,
+      "sha256": "3f9d59dd666bd50045fd291fc676d17d412d7f0af8daf11651453c02c7f913ea"
     },
     "armv7": {
-      "ukuran": 55460403,
-      "sha256": "3bc5f339fbb93103c965524571d7c6d0e183fc7cbe66825d25a3607d82dff369"
+      "ukuran": 55460366,
+      "sha256": "fa68e4dcf22108d521540b5cae241b0e1a5d6cc44c09ec140b0b2710d5511471"
     },
     "universal": {
-      "ukuran": 75725237,
-      "sha256": "0aeaf715d19fb85a62a428f876fd21180a01b3bd1c23848e2ce469975666d124"
+      "ukuran": 75725197,
+      "sha256": "eefda98c3f99638025fc5f7af37c456c524fb87e737214e809a22f2a704b10f2"
     }
   }
 }
