@@ -1,3 +1,3 @@
 Pembaruan RAPS STAR:
-• Store menambah item baru: ID Level 6 (lencana animasi SVGA), 1.200 coin untuk 30 hari.
-• Lengkapnya: ID Level 4 (1.000), ID Level 6 (1.200), ID Level 7 (1.250), ID Level 9 (1.500), semuanya 30 hari.
+• Kategori baru di Store: ID Unik. Berisi animasi ID Level 4 (1.000 coin), Level 6 (1.200), Level 7 (1.250), dan Level 9 (1.500), semuanya 30 hari.
+• ID Unik tidak lagi bercampur di kategori Lencana.
