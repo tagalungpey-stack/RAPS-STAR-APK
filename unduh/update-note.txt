@@ -1,4 +1,3 @@
 Pembaruan RAPS STAR:
-• Top up DANA kini otomatis tertuju ke nomor 087739458896 (Raps store): tekan Bayar lewat DANA, nomor tersalin, DANA terbuka.
-• Top up QRIS memakai QRIS Raps store (NMID ID1026661482814), bisa discan atau disimpan ke galeri.
-• Akun pemilik hanya fedli840@gmail.com.
+• Store punya item baru: ID Level 9 (lencana animasi SVGA), harga 1.500 coin untuk 30 hari, langsung bisa dibeli tanpa menunggu panel.
+• Asetnya di https://tagalungpey-stack.github.io/RAPS-STAR-APK/aset/idlvl9.svga
