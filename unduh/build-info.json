@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.57",
-  "catatan": "Pembaruan RAPS STAR:\n• Top up DANA kini otomatis tertuju ke nomor 087739458896 (Raps store): tekan Bayar lewat DANA, nomor tersalin, DANA terbuka.\n• Top up QRIS memakai QRIS Raps store (NMID ID1026661482814), bisa discan atau disimpan ke galeri.\n• Akun pemilik hanya fedli840@gmail.com.",
-  "ukuran_apk": 57468537,
-  "sha256_apk": "656676fb3ad06a8429fe1228958d38f985bcfda498c780c3685419de8df6f140",
+  "versi": "1.0.58",
+  "catatan": "Pembaruan RAPS STAR:\n• Store punya item baru: ID Level 9 (lencana animasi SVGA), harga 1.500 coin untuk 30 hari, langsung bisa dibeli tanpa menunggu panel.\n• Asetnya di https://tagalungpey-stack.github.io/RAPS-STAR-APK/aset/idlvl9.svga",
+  "ukuran_apk": 57469051,
+  "sha256_apk": "cc011f9624ba4dfb369b783fe7b42dc40272c6b2565d6123d15a80e4a51da21f",
   "abis": {
     "arm64": {
-      "ukuran": 57468537,
-      "sha256": "656676fb3ad06a8429fe1228958d38f985bcfda498c780c3685419de8df6f140"
+      "ukuran": 57469051,
+      "sha256": "cc011f9624ba4dfb369b783fe7b42dc40272c6b2565d6123d15a80e4a51da21f"
     },
     "armv7": {
-      "ukuran": 55619687,
-      "sha256": "73d1627af633eb9c89faa047910c0e116b48224b21ee54a6bc5c26276aea5460"
+      "ukuran": 55620199,
+      "sha256": "7aa354ad8ccc560d301e5af51f6beacd586cd2394cd323588cddcb0d5b309d4f"
     },
     "universal": {
-      "ukuran": 75884517,
-      "sha256": "4c67193858ddcf53367c236e2998e535cccae46f45a36f9d75a903a8cd69670b"
+      "ukuran": 75885024,
+      "sha256": "0946da810d0d091b655b0f15a11535d6afc3d60b10242a2ddfb94f74a3ecd523"
     }
   }
 }
