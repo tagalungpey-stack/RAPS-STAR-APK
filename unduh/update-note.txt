@@ -1,3 +1,4 @@
 Pembaruan RAPS STAR:
-• Panel Manager dan Panel Admin kini muncul di tab Saya setelah dikirim dari panel developer.
-• Dialog pembaruan menampilkan unduhan kecil otomatis setiap ada versi baru.
+• Customer Service sekarang langsung tersambung ke akun pemilik, jadi pesan pengguna masuk ke akun kamu.
+• Baru: menu Kirim Pengumuman Resmi yang hanya muncul di akun pemilik, lengkap dengan judul, isi, foto, dan pilihan sematkan.
+• Pengumuman kiriman akun kamu tampil di tab Pesan semua pengguna, dan bisa dihapus dari layar yang sama.
