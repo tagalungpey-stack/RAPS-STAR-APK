@@ -1,3 +1,4 @@
 Pembaruan RAPS STAR:
-• Kategori baru di Store: ID Unik. Berisi animasi ID Level 4 (1.000 coin), Level 6 (1.200), Level 7 (1.250), dan Level 9 (1.500), semuanya 30 hari.
-• ID Unik tidak lagi bercampur di kategori Lencana.
+• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.
+• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.
+• Harga 700 sampai 1.500 coin untuk 30 hari.
