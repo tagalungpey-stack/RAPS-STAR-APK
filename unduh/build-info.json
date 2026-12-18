@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.70",
-  "catatan": "Pembaruan RAPS STAR:\n• Perbaikan: ID Khusus kini muncul di profil (baris ID di samping ikon salin), di profil sendiri maupun profil orang lain.\n• ID yang baru diberikan dari panel atau baru dibeli langsung tampil tanpa menutup aplikasi.\n• Baris ID tidak pernah kosong lagi: kalau belum punya ID Khusus, tampil nomor ID resmi.",
-  "ukuran_apk": 57491964,
-  "sha256_apk": "bbab3a87a84f14a2b28fb88aff9d8bfff3ca9d6e82fd3bb5e2ca4e96e932895f",
+  "versi": "1.0.71",
+  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
+  "ukuran_apk": 57493446,
+  "sha256_apk": "8f743f8853951fa5595f41d90109535ad69adc34c34fba3256389bdc9fbaf917",
   "abis": {
     "arm64": {
-      "ukuran": 57491964,
-      "sha256": "bbab3a87a84f14a2b28fb88aff9d8bfff3ca9d6e82fd3bb5e2ca4e96e932895f"
+      "ukuran": 57493446,
+      "sha256": "8f743f8853951fa5595f41d90109535ad69adc34c34fba3256389bdc9fbaf917"
     },
     "armv7": {
-      "ukuran": 55643107,
-      "sha256": "030de364a2ab82f4cef5dfbda8fe1226951631064b2c0ecad0f4581949b71379"
+      "ukuran": 55644590,
+      "sha256": "e36913b924b805b965fdf0f080f9b908da2125b0f3f12ee702907baf08aa84f9"
     },
     "universal": {
-      "ukuran": 75907949,
-      "sha256": "3ccc5f59b264a4a21f1e05b961f8d07fc6452ddf90a4e0f5f5cacb41c078c59e"
+      "ukuran": 75909421,
+      "sha256": "7f6695bb8b7ed904e8a43910861d2575c87f581aac23ed4053332e4edd85d242"
     }
   }
 }
