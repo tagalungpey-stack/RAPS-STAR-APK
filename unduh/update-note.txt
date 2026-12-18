@@ -1,4 +1,4 @@
 Pembaruan RAPS STAR:
-• Label SID sekarang menempel di dalam kapsul ID, menyatu dengan angkanya, di profil sendiri maupun profil orang lain.
-• Piringan level tetap di kiri kapsul, ikon salin tetap di kanan.
-• Ukuran label SID ikut menyesuaikan tempat tampil, jadi tidak menutupi angka.
+• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.
+• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.
+• Harga 700 sampai 1.500 coin untuk 30 hari.
