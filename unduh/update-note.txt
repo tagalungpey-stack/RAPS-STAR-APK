@@ -1,4 +1,4 @@
 Pembaruan RAPS STAR:
-• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.
-• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.
-• Harga 700 sampai 1.500 coin untuk 30 hari.
+• Perbaikan dompet: saldo tidak lagi tampil 0 ketika gagal dimuat, saldo terakhir tetap ditampilkan.
+• Dompet tidak pernah ditimpa nol: saldo lama dari dokumen ber-ID angka dipulihkan lebih dulu.
+• Pesan galat dompet lebih jelas, dan saldo langsung kembali begitu jaringan pulih.
