@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.71",
-  "catatan": "Pembaruan RAPS STAR:\n• Label SID sekarang menempel di dalam kapsul ID, menyatu dengan angkanya, di profil sendiri maupun profil orang lain.\n• Piringan level tetap di kiri kapsul, ikon salin tetap di kanan.\n• Ukuran label SID ikut menyesuaikan tempat tampil, jadi tidak menutupi angka.",
-  "ukuran_apk": 57493446,
-  "sha256_apk": "8f743f8853951fa5595f41d90109535ad69adc34c34fba3256389bdc9fbaf917",
+  "versi": "1.0.72",
+  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
+  "ukuran_apk": 57493488,
+  "sha256_apk": "96dea8b0c3fd931e2f3c5f678588b164fa223c969b940811403d4480aca08c5a",
   "abis": {
     "arm64": {
-      "ukuran": 57493446,
-      "sha256": "8f743f8853951fa5595f41d90109535ad69adc34c34fba3256389bdc9fbaf917"
+      "ukuran": 57493488,
+      "sha256": "96dea8b0c3fd931e2f3c5f678588b164fa223c969b940811403d4480aca08c5a"
     },
     "armv7": {
-      "ukuran": 55644590,
-      "sha256": "e36913b924b805b965fdf0f080f9b908da2125b0f3f12ee702907baf08aa84f9"
+      "ukuran": 55644632,
+      "sha256": "d8dfada3f005132915e1fe5b5309538ed0b85ff024a1cb11825ab5d1b38a983c"
     },
     "universal": {
-      "ukuran": 75909421,
-      "sha256": "7f6695bb8b7ed904e8a43910861d2575c87f581aac23ed4053332e4edd85d242"
+      "ukuran": 75909474,
+      "sha256": "59c1b9aa27f7250c9aae6ea6b9b083880d4dc67b87ee1b19990dc41a01df5a43"
     }
   }
 }
