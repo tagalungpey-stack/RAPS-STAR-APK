@@ -1,4 +1,4 @@
 Pembaruan RAPS STAR:
-• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.
-• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.
-• Harga 700 sampai 1.500 coin untuk 30 hari.
+• ID Khusus (kapsul SID + angka) sekarang terlihat oleh semua orang di dalam room, tepat di bawah nama pengirim pesan.
+• Ukuran angka dan label SID di kapsul diperkecil supaya tidak mendominasi.
+• ID yang baru dibeli atau diberi dari panel langsung tampil di profil publik.
