@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "versi": "1.0.78",
-  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
+  "catatan": "Pembaruan RAPS STAR:\n• Store: ID spesial kini satu halaman saja. ID Unik dan ID Khusus digabung di menu ID Khusus.\n• Semua piringan level dan ID Khusus dari panel tampil bersama, bisa langsung dibeli.\n• Perbaikan dompet: saldo tidak lagi tampil 0 saat gagal dimuat, saldo terakhir tetap ditampilkan.",
   "ukuran_apk": 62962499,
   "sha256_apk": "180368d6b51c79b92028b1cfebf441bb45092355862dcea8f31b3ac31cb2604c",
   "abis": {
