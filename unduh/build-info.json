@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.78",
-  "catatan": "Pembaruan RAPS STAR:\n• Store: ID spesial kini satu halaman saja. ID Unik dan ID Khusus digabung di menu ID Khusus.\n• Semua piringan level dan ID Khusus dari panel tampil bersama, bisa langsung dibeli.\n• Perbaikan dompet: saldo tidak lagi tampil 0 saat gagal dimuat, saldo terakhir tetap ditampilkan.",
-  "ukuran_apk": 62962499,
-  "sha256_apk": "180368d6b51c79b92028b1cfebf441bb45092355862dcea8f31b3ac31cb2604c",
+  "versi": "1.0.79",
+  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
+  "ukuran_apk": 62962686,
+  "sha256_apk": "7d6a3ed58f291ed231428f9cc50519039005e6774042507c47a7ccc9abe81ab1",
   "abis": {
     "arm64": {
-      "ukuran": 62962499,
-      "sha256": "180368d6b51c79b92028b1cfebf441bb45092355862dcea8f31b3ac31cb2604c"
+      "ukuran": 62962686,
+      "sha256": "7d6a3ed58f291ed231428f9cc50519039005e6774042507c47a7ccc9abe81ab1"
     },
     "armv7": {
-      "ukuran": 59656502,
-      "sha256": "35b1c42367cb3d156cd6b7a6f8b41504a93b71e4e0a7e64e8c2a306d99407833"
+      "ukuran": 59656704,
+      "sha256": "3519c3d80d045d622365391d6209edc65aa9d70df848284beb883659915d69f0"
     },
     "universal": {
-      "ukuran": 95844592,
-      "sha256": "cf41bfe2972f4d4f031fe99c99b78ee45751a47dd3e9036fd9a170692cd3847a"
+      "ukuran": 95844780,
+      "sha256": "3517cf07247cde564d9c79c24fce9f74b096652c6a4ae8a2fa2c214b35973763"
     }
   }
 }
