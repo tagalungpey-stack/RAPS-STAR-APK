@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.77",
-  "catatan": "Pembaruan RAPS STAR:\n• Perbaikan dompet: saldo tidak lagi tampil 0 ketika gagal dimuat, saldo terakhir tetap ditampilkan.\n• Dompet tidak pernah ditimpa nol: saldo lama dari dokumen ber-ID angka dipulihkan lebih dulu.\n• Pesan galat dompet lebih jelas, dan saldo langsung kembali begitu jaringan pulih.",
-  "ukuran_apk": 62962652,
-  "sha256_apk": "9b4c07b546094e32583a5a7159eb17ce5b2de7d8a3bcb7b888523b96faa5b7de",
+  "versi": "1.0.78",
+  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
+  "ukuran_apk": 62962499,
+  "sha256_apk": "180368d6b51c79b92028b1cfebf441bb45092355862dcea8f31b3ac31cb2604c",
   "abis": {
     "arm64": {
-      "ukuran": 62962652,
-      "sha256": "9b4c07b546094e32583a5a7159eb17ce5b2de7d8a3bcb7b888523b96faa5b7de"
+      "ukuran": 62962499,
+      "sha256": "180368d6b51c79b92028b1cfebf441bb45092355862dcea8f31b3ac31cb2604c"
     },
     "armv7": {
-      "ukuran": 59656661,
-      "sha256": "883baf697ca20b1e7033f1b3e21a2ce44676216aa4644322899f9a367ce446b0"
+      "ukuran": 59656502,
+      "sha256": "35b1c42367cb3d156cd6b7a6f8b41504a93b71e4e0a7e64e8c2a306d99407833"
     },
     "universal": {
-      "ukuran": 95844736,
-      "sha256": "2fa9f0c2d6f5721d949b1619cb9a85070f71b397d15e4c3c1f06c869b08c969e"
+      "ukuran": 95844592,
+      "sha256": "cf41bfe2972f4d4f031fe99c99b78ee45751a47dd3e9036fd9a170692cd3847a"
     }
   }
 }
