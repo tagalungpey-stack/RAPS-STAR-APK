@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "versi": "1.0.81",
-  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
+  "catatan": "Pembaruan RAPS STAR:\n• Room tidak lagi hilang dari beranda. Room yang sedang kosong tetap tampil dengan tanda \"kosong\".\n• Room baru langsung muncul di beranda setelah dibuat, tanpa perlu masuk dulu.\n• Urutan daftar: room yang disematkan di atas, lalu room yang paling ramai.",
   "ukuran_apk": 62963358,
   "sha256_apk": "462277f2668b431043042e05b91b21fd75d3ade706398c20152d937aaa349353",
   "abis": {
