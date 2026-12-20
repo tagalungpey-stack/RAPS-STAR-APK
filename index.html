@@ -61,19 +61,22 @@
     <div class="logo">RS</div>
     <h1>RAPS STAR</h1>
     <p class="sub">Versi terbaru untuk Android</p>
-    <div class="badge">Versi 1.0.3 &middot; 20 November 2026</div>
+    <div class="badge" id="versiBadge">Versi terbaru</div>
   </header>
 
   <div class="card">
     <h2>Pilih berkas unduhan</h2>
-    <a class="btn utama" href="https://github.com/tagalungpey-stack/RAPS-STAR-APK/releases/download/raps-1.0.3/app-arm64-v8a-release.apk">
-      <span>Unduh untuk HP modern (arm64)</span><span class="kecil">55 MB</span>
+    <a class="btn utama" id="btnArm64" data-abi="arm64" data-file="app-arm64-v8a-release.apk"
+       href="https://github.com/tagalungpey-stack/RAPS-STAR-APK/releases/latest/download/app-arm64-v8a-release.apk">
+      <span>Unduh untuk HP modern (arm64)</span><span class="kecil" id="ukuranArm64">APK</span>
     </a>
-    <a class="btn" href="https://github.com/tagalungpey-stack/RAPS-STAR-APK/releases/download/raps-1.0.3/app-armeabi-v7a-release.apk">
-      <span>Unduh untuk HP lama (armv7)</span><span class="kecil">53 MB</span>
+    <a class="btn" id="btnArmv7" data-abi="armv7" data-file="app-armeabi-v7a-release.apk"
+       href="https://github.com/tagalungpey-stack/RAPS-STAR-APK/releases/latest/download/app-armeabi-v7a-release.apk">
+      <span>Unduh untuk HP lama (armv7)</span><span class="kecil" id="ukuranArmv7">APK</span>
     </a>
-    <a class="btn" href="https://github.com/tagalungpey-stack/RAPS-STAR-APK/releases/download/raps-1.0.3/app-universal-release.apk">
-      <span>Unduh universal (semua HP)</span><span class="kecil">72 MB</span>
+    <a class="btn" id="btnUniversal" data-abi="universal" data-file="app-universal-release.apk"
+       href="https://github.com/tagalungpey-stack/RAPS-STAR-APK/releases/latest/download/app-universal-release.apk">
+      <span>Unduh universal (semua HP)</span><span class="kecil" id="ukuranUniversal">APK</span>
     </a>
     <p class="note" style="margin:12px 0 0">Kalau ragu, pilih yang universal. Ukurannya lebih besar karena berisi kode untuk semua jenis prosesor.</p>
   </div>
@@ -91,8 +94,13 @@
   </div>
 
   <div class="card">
+    <h2>Yang baru di versi ini</h2>
+    <p class="note" id="catatanRilis" style="margin:0; white-space:pre-line">Memuat catatan rilis…</p>
+  </div>
+
+  <div class="card">
     <h2>Pembaruan</h2>
-    <p class="note" style="margin:0">Versi baru dipasang menimpa versi lama, data akun tetap tersimpan. Semua rilis ada di <a href="https://github.com/tagalungpey-stack/RAPS-STAR-APK/releases">halaman rilis</a>.</p>
+    <p class="note" style="margin:0">Versi baru dipasang menimpa versi lama, data akun tetap tersimpan. Kalau di HP masih terpasang versi lama, buka aplikasi lalu setujui dialog pembaruan, atau unduh APK di atas dan pasang menimpa. Semua rilis ada di <a href="https://github.com/tagalungpey-stack/RAPS-STAR-APK/releases">halaman rilis</a>.</p>
   </div>
 
   <footer>
@@ -101,5 +109,38 @@
     <a href="https://tagalungpey-stack.github.io/raps-star-legal/terms.html">Ketentuan Layanan</a>
   </footer>
 </div>
+<script>
+// Halaman ini dulu menulis tautan mati ke rilis raps-1.0.3, jadi semua orang
+// mengunduh APK lama dan melihat tampilan lama. Sekarang tautan diambil dari
+// build-info.json yang ditulis pipeline setiap rilis, dengan cadangan
+// /releases/latest/download/ kalau berkas itu gagal dimuat.
+(async function () {
+  const REPO = "https://github.com/tagalungpey-stack/RAPS-STAR-APK";
+  const badge = document.getElementById("versiBadge");
+  const mb = (b) => (b / 1048576).toFixed(1).replace(".", ",") + " MB";
+  try {
+    const r = await fetch("unduh/build-info.json?t=" + Date.now(), { cache: "no-store" });
+    const d = await r.json();
+    if (d && d.versi) {
+      const tanggal = d.tanggal || d.publishedAt || "";
+      badge.textContent = "Versi " + d.versi + (tanggal ? " \u00b7 " + tanggal : " \u00b7 terbaru");
+      const pasang = (idBtn, idUkuran, abi) => {
+        const btn = document.getElementById(idBtn);
+        const uk = document.getElementById(idUkuran);
+        if (btn && d.versi) btn.href = REPO + "/releases/download/raps-" + d.versi + "/" + btn.dataset.file;
+        const info = d.abis && d.abis[abi];
+        if (uk && info && info.ukuran) uk.textContent = mb(info.ukuran);
+      };
+      pasang("btnArm64", "ukuranArm64", "arm64");
+      pasang("btnArmv7", "ukuranArmv7", "armv7");
+      pasang("btnUniversal", "ukuranUniversal", "universal");
+      const catatan = document.getElementById("catatanRilis");
+      if (catatan && d.catatan) catatan.textContent = d.catatan;
+    }
+  } catch (e) {
+    // Biarkan tautan cadangan /releases/latest/download/ yang dipakai.
+  }
+})();
+</script>
 </body>
 </html>
