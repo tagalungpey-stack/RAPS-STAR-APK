@@ -1,4 +1,4 @@
 Pembaruan RAPS STAR:
-• Piringan SVGA level 1 sampai 9 kini menempel langsung di kiri kapsul angka ID, menyatu tanpa celah.
-• Tepi piringan masuk sedikit ke kapsul, jadi terbaca sebagai satu kesatuan SID.
-• Berlaku di profil sendiri, profil orang lain, dan halaman edit profil.
+• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.
+• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.
+• Harga 700 sampai 1.500 coin untuk 30 hari.
