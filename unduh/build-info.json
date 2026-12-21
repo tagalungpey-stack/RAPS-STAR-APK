@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.85",
-  "catatan": "Pembaruan RAPS STAR:\n• Aset VIP baru: bingkai VIP3, VIP4, VIP6, VIP7 dan efek masuk VIP4, VIP5 (animasi SVGA) langsung tampil di profil, room, dan daftar VIP.\n• Suara room: kalau jalur langsung diblokir jaringan, aplikasi otomatis mengulang sambungan lewat relay setelah 12 detik.\n• Status suara di room kini menyebut \"lewat relay\" atau \"jaringan membatasi\" supaya mudah dicek.",
-  "ukuran_apk": 62966413,
-  "sha256_apk": "c1dc1b9b8c1180fce75e3b45aeeba027bf633e36706c4c77cfe38f6541d3bece",
+  "versi": "1.0.86",
+  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
+  "ukuran_apk": 62966640,
+  "sha256_apk": "0dc638491789cd56ff918870489bf479dfeaf4b6e55a57f45466f78db430f424",
   "abis": {
     "arm64": {
-      "ukuran": 62966413,
-      "sha256": "c1dc1b9b8c1180fce75e3b45aeeba027bf633e36706c4c77cfe38f6541d3bece"
+      "ukuran": 62966640,
+      "sha256": "0dc638491789cd56ff918870489bf479dfeaf4b6e55a57f45466f78db430f424"
     },
     "armv7": {
-      "ukuran": 59660418,
-      "sha256": "1c3d5672cb6194ae49be667bfd4f2d2088706f0d90c643689f694094b3c50c6b"
+      "ukuran": 59660650,
+      "sha256": "2ce22c4fd040920b49c1b33d76dfcafd2636de8193f8da7cd71b7f84681459a8"
     },
     "universal": {
-      "ukuran": 95848490,
-      "sha256": "bf47c2141873d3fa88001534508922dd0c6a88ed565e11a490359b40254c46ec"
+      "ukuran": 95848723,
+      "sha256": "131793471f171ec28c72932868c84b17e24c1c7b349cbc1464781b34225cc38e"
     }
   }
 }
