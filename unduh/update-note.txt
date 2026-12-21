@@ -1,4 +1,4 @@
 Pembaruan RAPS STAR:
-• Store: menu "Unique ID" dan "Lencana" dihapus dari daftar kiri.
-• ID cantik dan gambar ID tetap bisa dibeli, sekarang ada di halaman ID Khusus.
-• Halaman ID Khusus kini memuat semua jenis ID: piringan level, ID Khusus panel, dan ID cantik.
+• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.
+• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.
+• Harga 700 sampai 1.500 coin untuk 30 hari.
