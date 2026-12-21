@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.81",
-  "catatan": "Pembaruan RAPS STAR:\n• Room tidak lagi hilang dari beranda. Room yang sedang kosong tetap tampil dengan tanda \"kosong\".\n• Room baru langsung muncul di beranda setelah dibuat, tanpa perlu masuk dulu.\n• Urutan daftar: room yang disematkan di atas, lalu room yang paling ramai.",
-  "ukuran_apk": 62963358,
-  "sha256_apk": "462277f2668b431043042e05b91b21fd75d3ade706398c20152d937aaa349353",
+  "versi": "1.0.83",
+  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
+  "ukuran_apk": 62964894,
+  "sha256_apk": "d437d3d86a543de0b7caae7e3f55100188fa3b5b39c474cddaeb922f1663a640",
   "abis": {
     "arm64": {
-      "ukuran": 62963358,
-      "sha256": "462277f2668b431043042e05b91b21fd75d3ade706398c20152d937aaa349353"
+      "ukuran": 62964894,
+      "sha256": "d437d3d86a543de0b7caae7e3f55100188fa3b5b39c474cddaeb922f1663a640"
     },
     "armv7": {
-      "ukuran": 59657374,
-      "sha256": "fe0dadb30221647766f2c9cad23306472bb630928a4b0068ceb1d61c97a8f3ed"
+      "ukuran": 59658896,
+      "sha256": "99ad22aefe2bba5940d1d9007da76261e8389e9e7c510ae0f08fd0819414ce8a"
     },
     "universal": {
-      "ukuran": 95845442,
-      "sha256": "ddab50e2a479a720e3ae67f45b057906759e7abb64d9fdd0a47c0b7974665a5f"
+      "ukuran": 95846970,
+      "sha256": "a28990b9d8e1fe6e2902ea640130ed7f9aef01a686bb0bf28c0a36b4ea790905"
     }
   }
 }
