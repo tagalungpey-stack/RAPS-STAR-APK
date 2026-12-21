@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.84",
-  "catatan": "Pembaruan RAPS STAR:\n• Store: menu \"Unique ID\" dan \"Lencana\" dihapus dari daftar kiri.\n• ID cantik dan gambar ID tetap bisa dibeli, sekarang ada di halaman ID Khusus.\n• Halaman ID Khusus kini memuat semua jenis ID: piringan level, ID Khusus panel, dan ID cantik.",
-  "ukuran_apk": 62965080,
-  "sha256_apk": "b7694036d40424e7ce1a669fdca559cd0d26333ef47cee16b4041569edd09a06",
+  "versi": "1.0.85",
+  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
+  "ukuran_apk": 62966413,
+  "sha256_apk": "c1dc1b9b8c1180fce75e3b45aeeba027bf633e36706c4c77cfe38f6541d3bece",
   "abis": {
     "arm64": {
-      "ukuran": 62965080,
-      "sha256": "b7694036d40424e7ce1a669fdca559cd0d26333ef47cee16b4041569edd09a06"
+      "ukuran": 62966413,
+      "sha256": "c1dc1b9b8c1180fce75e3b45aeeba027bf633e36706c4c77cfe38f6541d3bece"
     },
     "armv7": {
-      "ukuran": 59659093,
-      "sha256": "52e0301c45b693d20bfd99ecd41cf45810550bb16a543fd245341a27b23431b0"
+      "ukuran": 59660418,
+      "sha256": "1c3d5672cb6194ae49be667bfd4f2d2088706f0d90c643689f694094b3c50c6b"
     },
     "universal": {
-      "ukuran": 95847170,
-      "sha256": "8f39263ba4830c78702ad82dad87cc9e8fc04e714c12ba29a42572de696ddaff"
+      "ukuran": 95848490,
+      "sha256": "bf47c2141873d3fa88001534508922dd0c6a88ed565e11a490359b40254c46ec"
     }
   }
 }
