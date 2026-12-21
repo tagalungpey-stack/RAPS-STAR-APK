@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "versi": "1.0.85",
-  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
+  "catatan": "Pembaruan RAPS STAR:\n• Aset VIP baru: bingkai VIP3, VIP4, VIP6, VIP7 dan efek masuk VIP4, VIP5 (animasi SVGA) langsung tampil di profil, room, dan daftar VIP.\n• Suara room: kalau jalur langsung diblokir jaringan, aplikasi otomatis mengulang sambungan lewat relay setelah 12 detik.\n• Status suara di room kini menyebut \"lewat relay\" atau \"jaringan membatasi\" supaya mudah dicek.",
   "ukuran_apk": 62966413,
   "sha256_apk": "c1dc1b9b8c1180fce75e3b45aeeba027bf633e36706c4c77cfe38f6541d3bece",
   "abis": {

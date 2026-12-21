@@ -1,4 +1,4 @@
 Pembaruan RAPS STAR:
-• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.
-• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.
-• Harga 700 sampai 1.500 coin untuk 30 hari.
+• Aset VIP baru: bingkai VIP3, VIP4, VIP6, VIP7 dan efek masuk VIP4, VIP5 (animasi SVGA) langsung tampil di profil, room, dan daftar VIP.
+• Suara room: kalau jalur langsung diblokir jaringan, aplikasi otomatis mengulang sambungan lewat relay setelah 12 detik.
+• Status suara di room kini menyebut "lewat relay" atau "jaringan membatasi" supaya mudah dicek.
