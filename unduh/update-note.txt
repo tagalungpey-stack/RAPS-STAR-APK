@@ -1,5 +1,4 @@
 Pembaruan RAPS STAR:
-• Suara room: ditambah server relay (TURN) supaya tetap tersambung walau jaringan operator memblokir sambungan langsung antar HP.
-• Mikrofon sekarang baru disiapkan setelah izin diberikan, jadi suara benar-benar tertangkap.
-• Kalau sambungan gagal, aplikasi mengulang otomatis lewat relay tanpa perlu keluar room.
-• Status suara di room kini menunjukkan jumlah orang yang benar-benar tersambung.
+• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.
+• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.
+• Harga 700 sampai 1.500 coin untuk 30 hari.
