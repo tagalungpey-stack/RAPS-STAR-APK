@@ -1,4 +1,4 @@
 Pembaruan RAPS STAR:
-• Room tidak lagi hilang dari beranda. Room yang sedang kosong tetap tampil dengan tanda "kosong".
-• Room baru langsung muncul di beranda setelah dibuat, tanpa perlu masuk dulu.
-• Urutan daftar: room yang disematkan di atas, lalu room yang paling ramai.
+• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.
+• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.
+• Harga 700 sampai 1.500 coin untuk 30 hari.
