@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RAPS STAR · Green Screen Live</title>
+<title>Green Screen Live · Efek Gift</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{width:100%;height:100%;overflow:hidden;background:#00FF00;font-family:Arial,Helvetica,sans-serif}
@@ -37,9 +37,9 @@
 </style></head>
 <body>
 <div id="layar">
-  <div id="atas">RAPS STAR · LIVE ROOM</div>
+  <div id="atas"></div>
   <div id="nama"></div>
-  <div id="bawah">Gabung Room Sekarang<small>Unduh RAPS STAR · ID Official 100000</small></div>
+  <div id="bawah"></div>
 
   <div id="daftar"></div>
   <div id="uji"></div>
@@ -71,6 +71,17 @@ const PETA = {
 };
 
 const q = new URLSearchParams(location.search);
+
+/* Teks bingkai opsional: ?judul=Namamu&sub=Info%20tambahan
+   Tanpa parameter ini, green screen benar-benar polos tanpa tulisan. */
+const judulKustom = q.get("judul");
+const subKustom = q.get("sub");
+if (judulKustom || subKustom) {
+  document.getElementById("atas").textContent = judulKustom || "";
+  const bawah = document.getElementById("bawah");
+  bawah.textContent = subKustom || "";
+  if (judulKustom) document.body.classList.add("bingkai");
+}
 if (q.get("bingkai")==="1") document.body.classList.add("bingkai");
 if (q.get("bantuan")==="1") document.body.classList.add("bantuan");
 if (q.get("uji")==="1")     document.body.classList.add("uji");
