@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAPS STAR · Green Screen Live</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:100%;height:100%;overflow:hidden;background:#00FF00;font-family:Arial,Helvetica,sans-serif}
+  #layar{position:relative;width:100vw;height:100vh;background:#00FF00;overflow:hidden}
+
+  /* Tampilan hanya muncul kalau ?bingkai=1. Untuk OBS/LIVE Studio biarkan polos
+     supaya Chroma Key menghapus hijau dan efek tampil sendiri di atas kamera. */
+  body.bingkai #atas{display:flex}
+  body.bingkai #bawah{display:flex}
+  #atas,#bawah{display:none;position:absolute;left:0;right:0;z-index:5;color:#fff;align-items:center;justify-content:center;font-weight:800}
+  #atas{top:0;height:12vh;background:linear-gradient(180deg,#0B0E18,#0B0E18E6 80%,#0B0E1800);font-size:4.2vh;letter-spacing:.3vh}
+  #bawah{bottom:0;height:14vh;flex-direction:column;background:linear-gradient(0deg,#0B0E18,#0B0E18EE 75%,#0B0E1800);color:#FFD166;font-size:3.4vh;gap:.8vh}
+  #bawah small{color:#E7EEF6;font-size:2.2vh;font-weight:400}
+
+  .efek{position:absolute;left:50%;bottom:4vh;height:78vh;transform:translateX(-50%);pointer-events:none;
+        animation:masuk .5s ease-out both;z-index:3}
+  .efek.keluar{animation:keluar .6s ease-in both}
+  @keyframes masuk{from{opacity:0;transform:translateX(-50%) translateY(6vh) scale(.85)}to{opacity:1;transform:translateX(-50%) translateY(0) scale(1)}}
+  @keyframes keluar{to{opacity:0;transform:translateX(-50%) translateY(-3vh) scale(.95)}}
+
+  #nama{position:absolute;left:50%;bottom:84vh;transform:translateX(-50%);z-index:4;
+        background:#0B0E18E6;color:#fff;font-size:4.4vh;font-weight:800;padding:1.4vh 3.2vh;border-radius:999px;
+        border:.4vh solid #FFD166;white-space:nowrap;opacity:0;transition:opacity .3s}
+  #nama.tampil{opacity:1}
+  #nama b{color:#FFD166}
+
+  #daftar{display:none;position:absolute;right:2vh;top:14vh;z-index:6;background:#0B0E18E6;color:#fff;
+          border-radius:2vh;padding:2vh 2.4vh;font-size:2.6vh;line-height:1.7}
+  body.bantuan #daftar{display:block}
+  #uji{display:none;position:absolute;left:2vh;top:14vh;z-index:6;gap:1vh;flex-direction:column}
+  body.uji #uji{display:flex}
+  #uji button{font-size:2.4vh;padding:1.2vh 2vh;border-radius:1.2vh;border:0;background:#29E075;font-weight:800}
+</style></head>
+<body>
+<div id="layar">
+  <div id="atas">RAPS STAR · LIVE ROOM</div>
+  <div id="nama"></div>
+  <div id="bawah">Gabung Room Sekarang<small>Unduh RAPS STAR · ID Official 100000</small></div>
+
+  <div id="daftar"></div>
+  <div id="uji"></div>
+</div>
+
+<script>
+const DASAR = "https://raw.githubusercontent.com/tagalungpey-stack/RAPS-STAR-APK/main/aset/efek/";
+
+/* Daftar gift, efek, dan lama tayang. Nama kunci ditulis huruf kecil. */
+const EFEK = {
+  mawar:    { gambar: null,          judul: "Tampil nama",  lama: 5000, namaSaja: true },
+  kunti:    { gambar: "kunti.gif",   judul: "Kunti",        lama: 7000 },
+  buto:     { gambar: "buto-ijo.gif",judul: "Buto Ijo",     lama: 7000 },
+  sunami:   { gambar: "sunami.gif",  judul: "Sunami",       lama: 6500 },
+  paket:    { gambar: "paket.gif",   judul: "Paket",        lama: 6000 },
+  genderuwo:{ gambar: "genderuwo.gif",judul:"Genderuwo",    lama: 7000 },
+  tuyul:    { gambar: "tuyul.gif",   judul: "Tuyul",        lama: 7000 }
+};
+
+/* Nama gift TikTok -> kunci efek. Cocokkan nama gift persis di TikFinity
+   (bisa dengan bahasa Inggris), tambahkan baris sendiri bila perlu. */
+const PETA = {
+  "rose":"mawar","mawar":"mawar",
+  "ticket":"kunti","tiket":"kunti","kunti":"kunti",
+  "donut":"buto","donat":"buto","doughnut":"buto","buto":"buto",
+  "hat":"sunami","topi":"sunami","cowboy hat":"sunami","sunami":"sunami",
+  "package":"paket","paket":"paket","gift box":"paket",
+  "genderuwo":"genderuwo","tuyul":"tuyul"
+};
+
+const q = new URLSearchParams(location.search);
+if (q.get("bingkai")==="1") document.body.classList.add("bingkai");
+if (q.get("bantuan")==="1") document.body.classList.add("bantuan");
+if (q.get("uji")==="1")     document.body.classList.add("uji");
+
+const layar = document.getElementById("layar");
+const label = document.getElementById("nama");
+let sibuk = 0;
+
+function cari(nama){
+  nama = String(nama||"").trim().toLowerCase();
+  if (EFEK[nama]) return nama;
+  if (PETA[nama]) return PETA[nama];
+  for (const k in PETA) if (nama.includes(k)) return PETA[k];
+  return null;
+}
+
+function tampil(kunci, dari){
+  const e = EFEK[kunci];
+  if (!e) return;
+  sibuk++;
+  if (dari) { label.innerHTML = "<b>"+e.judul+"</b> dari "+dari.replace(/[<>&]/g,""); label.classList.add("tampil"); }
+  if (e.gambar){
+    const img = new Image();
+    img.className = "efek";
+    img.src = DASAR + e.gambar + "?v=" + Date.now();
+    layar.appendChild(img);
+    setTimeout(()=>{ img.classList.add("keluar"); setTimeout(()=>img.remove(),600); }, e.lama);
+  }
+  setTimeout(()=>{ if(--sibuk<=0) label.classList.remove("tampil"); }, e.lama+300);
+}
+
+/* Cara 1: lewat tautan, dipakai TikFinity Actions.
+   Contoh: .../greenscreen.html?gift=kunti&dari=Budi */
+const gift = q.get("gift");
+if (gift){ const k=cari(gift); if(k) tampil(k, q.get("dari")); }
+
+/* Cara 2: terima pesan dari halaman lain (window.postMessage) */
+addEventListener("message", ev=>{
+  const d = ev.data||{};
+  if (d.gift){ const k=cari(d.gift); if(k) tampil(k, d.dari); }
+});
+
+/* Cara 3: sambung langsung ke TikTok lewat server relay sendiri (opsional).
+   Pakai ?relay=wss://alamat-server-kamu agar gift live tampil otomatis. */
+const relay = q.get("relay");
+if (relay){
+  const sambung = ()=>{
+    const ws = new WebSocket(relay);
+    ws.onmessage = m=>{ try{ const d=JSON.parse(m.data); const k=cari(d.giftName||d.gift); if(k) tampil(k,d.nickname||d.dari); }catch(e){} };
+    ws.onclose = ()=>setTimeout(sambung,3000);
+  };
+  sambung();
+}
+
+/* Daftar bantuan dan tombol uji */
+const dft = document.getElementById("daftar");
+dft.innerHTML = Object.keys(EFEK).map(k=>"<div>"+EFEK[k].judul+" : <code>?gift="+k+"</code></div>").join("");
+const uji = document.getElementById("uji");
+Object.keys(EFEK).forEach(k=>{
+  const b=document.createElement("button"); b.textContent=EFEK[k].judul; b.onclick=()=>tampil(k,"Penonton"); uji.appendChild(b);
+});
+</script>
+</body></html>
