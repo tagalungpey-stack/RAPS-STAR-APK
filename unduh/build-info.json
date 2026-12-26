@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.0.107",
+  "versi": "1.1.4",
   "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
-  "ukuran_apk": 62987496,
-  "sha256_apk": "f9224e73849f40d6d46e1bb45edf4b8338765620ae0ebd1ac4cd506f337fba12",
+  "ukuran_apk": 62987646,
+  "sha256_apk": "a447b7a473890c1ff030641c77bc30c207b7d7db054fdc3490f37b75ec3b3f0a",
   "abis": {
     "arm64": {
-      "ukuran": 62987496,
-      "sha256": "f9224e73849f40d6d46e1bb45edf4b8338765620ae0ebd1ac4cd506f337fba12"
+      "ukuran": 62987646,
+      "sha256": "a447b7a473890c1ff030641c77bc30c207b7d7db054fdc3490f37b75ec3b3f0a"
     },
     "armv7": {
-      "ukuran": 59681508,
-      "sha256": "bf858272b9424df06cf561524d755a9548927b3fded893fe7285492a3308dab5"
+      "ukuran": 59681651,
+      "sha256": "aad2e344beab8875ecca8b6a651901cfc54e70738581fb86c9708c4aaf8b58ce"
     },
     "universal": {
-      "ukuran": 95869577,
-      "sha256": "c0d0aeafa0d2a1dc54d877714310f7961378b01677e8b6fcd12a15f0e3c96f63"
+      "ukuran": 95869729,
+      "sha256": "a6e98017edd094405def3d4a332f52aaba78e307e5ed3aa6dc21a3f2a0bfa04c"
     }
   }
 }
