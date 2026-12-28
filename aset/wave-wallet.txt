@@ -1,0 +1,127 @@
+/**
+ * Dompet coin RAPS STAR untuk game WaveGames.
+ * Tempel seluruh berkas ini di script.google.com, lalu Deploy sebagai Web app.
+ *
+ *   GET  .../exec?action=userInfo   -> profil + saldo coin pemain
+ *   POST .../exec?action=submitFlow -> taruhan (type 1) potong coin, menang (type 2) tambah coin
+ *
+ * Saldo dibaca dari Firestore wallets/{uid}.coins memakai token login Firebase
+ * yang dikirim aplikasi ke URL game.
+ */
+
+var PROYEK = 'raps-star';
+var FIRESTORE = 'https://firestore.googleapis.com/v1/projects/' + PROYEK + '/databases/(default)/documents';
+
+function doGet(e) { return layani(e, null); }
+function doPost(e) {
+  var isi = {};
+  try { isi = JSON.parse((e && e.postData && e.postData.contents) || '{}'); } catch (err) { isi = {}; }
+  return layani(e, isi);
+}
+
+function layani(e, body) {
+  var p = (e && e.parameter) || {};
+  var aksi = String(p.action || '').toLowerCase();
+  var isUserInfo = aksi.indexOf('userinfo') >= 0;
+  var isSubmit = aksi.indexOf('submitflow') >= 0;
+  if (!isUserInfo && !isSubmit) {
+    return balas({ success: false, message: 'Gunakan action=userInfo atau action=submitFlow' });
+  }
+  var token = p.token || p.userToken || (body && (body.token || body.userToken)) || '';
+  if (!token) return balas({ success: false, message: 'Token pemain tidak ada' });
+  var uid = uidDariToken(token);
+  if (!uid) return balas({ success: false, message: 'Token tidak dikenali' });
+
+  var profil = bacaProfil(uid, token);
+  if (isUserInfo) {
+    return balas({
+      success: true,
+      message: 'User info fetched successfully',
+      data: { id: uid, name: profil.nama, balance: profil.saldo, profilePicture: profil.foto },
+    });
+  }
+
+  var jumlah = Math.max(0, Math.trunc(Number((body && (body.betAmount || body.amount)) || 0)));
+  var jenis = Math.trunc(Number((body && body.type) || 0));
+  if (jenis !== 1 && jenis !== 2) {
+    return balas({ success: false, message: 'Kirim betAmount dan type 1 atau 2' });
+  }
+  var saldoBaru = jenis === 1 ? profil.saldo - jumlah : profil.saldo + jumlah;
+  if (jenis === 1 && saldoBaru < 0) {
+    return balas({ success: false, message: 'Coin tidak cukup', data: { id: uid, balance: profil.saldo, name: profil.nama } });
+  }
+  if (!tulisSaldo(uid, saldoBaru, token)) {
+    return balas({ success: false, message: 'Dompet menolak perubahan saldo', data: { id: uid, balance: profil.saldo, name: profil.nama } });
+  }
+  return balas({
+    success: true,
+    message: 'success',
+    data: { id: uid, balance: Math.max(0, saldoBaru), name: profil.nama, profilePicture: profil.foto },
+  });
+}
+
+function balas(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
+}
+
+function uidDariToken(token) {
+  try {
+    var bagian = String(token).split('.');
+    if (bagian.length !== 3) return '';
+    var isi = JSON.parse(Utilities.newBlob(Utilities.base64DecodeWebSafe(bagian[1])).getDataAsString());
+    return String(isi.user_id || isi.sub || '');
+  } catch (err) {
+    return '';
+  }
+}
+
+function bacaDokumen(path, token) {
+  try {
+    var r = UrlFetchApp.fetch(FIRESTORE + '/' + path, {
+      method: 'get',
+      headers: { Authorization: 'Bearer ' + token },
+      muteHttpExceptions: true,
+    });
+    if (r.getResponseCode() !== 200) return null;
+    return JSON.parse(r.getContentText());
+  } catch (err) {
+    return null;
+  }
+}
+
+function angka(f) {
+  if (!f) return 0;
+  if (f.integerValue !== undefined) return Number(f.integerValue) || 0;
+  if (f.doubleValue !== undefined) return Number(f.doubleValue) || 0;
+  return 0;
+}
+
+function teks(f) { return f && typeof f.stringValue === 'string' ? f.stringValue : ''; }
+
+function bacaProfil(uid, token) {
+  var dompet = bacaDokumen('wallets/' + uid, token);
+  var saldo = angka(dompet && dompet.fields ? dompet.fields.coins : null);
+  var nama = '';
+  var foto = '';
+  var user = bacaDokumen('users/' + uid, token);
+  if (user && user.fields) {
+    nama = teks(user.fields.name) || teks(user.fields.nama) || teks(user.fields.username);
+    foto = teks(user.fields.avatar) || teks(user.fields.photo) || '';
+  }
+  return { saldo: saldo, nama: nama || 'Player', foto: foto };
+}
+
+function tulisSaldo(uid, saldo, token) {
+  try {
+    var r = UrlFetchApp.fetch(FIRESTORE + '/wallets/' + uid + '?updateMask.fieldPaths=coins', {
+      method: 'patch',
+      contentType: 'application/json',
+      headers: { Authorization: 'Bearer ' + token },
+      payload: JSON.stringify({ fields: { coins: { integerValue: String(Math.max(0, Math.trunc(saldo))) } } }),
+      muteHttpExceptions: true,
+    });
+    return r.getResponseCode() === 200;
+  } catch (err) {
+    return false;
+  }
+}
