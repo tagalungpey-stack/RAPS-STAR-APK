@@ -27,12 +27,16 @@ function layani(e, body) {
   if (!isUserInfo && !isSubmit) {
     return balas({ success: false, message: 'Gunakan action=userInfo atau action=submitFlow' });
   }
+  // Apps Script tidak bisa membaca header Authorization, jadi token dibawa di alamat (?token=).
   var token = p.token || p.userToken || (body && (body.token || body.userToken)) || '';
-  if (!token) return balas({ success: false, message: 'Token pemain tidak ada' });
+  if (!token) return balas({ success: false, code: 401, message: 'Authorization token is required.' });
   var uid = uidDariToken(token);
-  if (!uid) return balas({ success: false, message: 'Token tidak dikenali' });
+  if (!uid) return balas({ success: false, code: 233, message: 'Invalid or missing user information in the token.' });
 
   var profil = bacaProfil(uid, token);
+  if (!profil.ada) {
+    return balas({ success: false, code: isUserInfo ? 404 : 422, message: 'User not found' });
+  }
   if (isUserInfo) {
     return balas({
       success: true,
@@ -100,6 +104,7 @@ function teks(f) { return f && typeof f.stringValue === 'string' ? f.stringValue
 
 function bacaProfil(uid, token) {
   var dompet = bacaDokumen('wallets/' + uid, token);
+  var ada = !!dompet;
   var saldo = angka(dompet && dompet.fields ? dompet.fields.coins : null);
   var nama = '';
   var foto = '';
@@ -108,7 +113,7 @@ function bacaProfil(uid, token) {
     nama = teks(user.fields.name) || teks(user.fields.nama) || teks(user.fields.username);
     foto = teks(user.fields.avatar) || teks(user.fields.photo) || '';
   }
-  return { saldo: saldo, nama: nama || 'Player', foto: foto };
+  return { saldo: saldo, nama: nama || 'Player', foto: foto, ada: ada };
 }
 
 function tulisSaldo(uid, saldo, token) {
