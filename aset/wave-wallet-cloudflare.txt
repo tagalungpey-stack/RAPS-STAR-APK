@@ -1,0 +1,138 @@
+/**
+ * wave-wallet — dompet coin RAPS STAR untuk game WaveGames.
+ * Tempel berkas ini ke Cloudflare Workers (gratis), lalu dua alamatnya
+ * dikirim ke WaveGames sebagai userInfo dan submitFlow.
+ *
+ *   GET  /wave/game/userInfo   -> profil + saldo coin pemain
+ *   POST /wave/game/submitFlow -> taruhan (type 1) potong coin, menang (type 2) tambah coin
+ *
+ * Saldo diambil dari Firestore wallets/{uid}.coins memakai token login Firebase
+ * yang dikirim aplikasi, jadi tidak perlu kunci admin.
+ */
+
+const PROYEK = "raps-star";
+const FIRESTORE = `https://firestore.googleapis.com/v1/projects/${PROYEK}/databases/(default)/documents`;
+
+const cors = {
+  "access-control-allow-origin": "*",
+  "access-control-allow-headers": "authorization,content-type",
+  "access-control-allow-methods": "GET,POST,OPTIONS",
+};
+
+const balas = (o, status = 200) =>
+  new Response(JSON.stringify(o), { status, headers: { "content-type": "application/json", ...cors } });
+
+function tokenDari(req, url, body) {
+  const a = req.headers.get("authorization") || "";
+  if (a.toLowerCase().startsWith("bearer ")) return a.slice(7).trim();
+  for (const k of ["token", "userToken", "user_token", "ut", "t", "authToken"]) {
+    const v = url.searchParams.get(k);
+    if (v && v.trim()) return v.trim();
+  }
+  for (const k of ["token", "userToken", "user_token"]) {
+    const v = body?.[k];
+    if (typeof v === "string" && v.trim()) return v.trim();
+  }
+  return "";
+}
+
+function uidDariJwt(token) {
+  const bagian = token.split(".");
+  if (bagian.length !== 3) return "";
+  try {
+    const isi = JSON.parse(atob(bagian[1].replace(/-/g, "+").replace(/_/g, "/")));
+    return String(isi.user_id || isi.sub || "");
+  } catch {
+    return "";
+  }
+}
+
+async function bacaDokumen(path, token) {
+  const r = await fetch(`${FIRESTORE}/${path}`, { headers: { authorization: `Bearer ${token}` } });
+  if (!r.ok) return null;
+  return await r.json();
+}
+
+const angkaField = (f) => {
+  if (!f) return 0;
+  if (f.integerValue !== undefined) return Number(f.integerValue) || 0;
+  if (f.doubleValue !== undefined) return Number(f.doubleValue) || 0;
+  return 0;
+};
+const teksField = (f) => (f && typeof f.stringValue === "string" ? f.stringValue : "");
+
+async function profil(uid, token) {
+  const dompet = await bacaDokumen(`wallets/${uid}`, token);
+  const ada = !!dompet;
+  const saldo = angkaField(dompet?.fields?.coins);
+  let nama = "";
+  let foto = "";
+  const user = await bacaDokumen(`users/${uid}`, token);
+  if (user?.fields) {
+    nama = teksField(user.fields.name) || teksField(user.fields.nama) || teksField(user.fields.username);
+    foto = teksField(user.fields.avatar) || teksField(user.fields.photo) || "";
+  }
+  return { saldo, nama: nama || "Player", foto, ada };
+}
+
+async function tulisSaldo(uid, saldo, token) {
+  const r = await fetch(`${FIRESTORE}/wallets/${uid}?updateMask.fieldPaths=coins`, {
+    method: "PATCH",
+    headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
+    body: JSON.stringify({ fields: { coins: { integerValue: String(Math.max(0, Math.trunc(saldo))) } } }),
+  });
+  return r.ok;
+}
+
+export default {
+  async fetch(req) {
+    if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+    const url = new URL(req.url);
+    const jalur = url.pathname.toLowerCase();
+    const aksi = (url.searchParams.get("action") || jalur.split("/").pop() || "").toLowerCase();
+    const isUserInfo = aksi.includes("userinfo");
+    const isSubmit = aksi.includes("submitflow");
+    if (!isUserInfo && !isSubmit) {
+      return balas({ success: false, message: "Gunakan /wave/game/userInfo atau /wave/game/submitFlow" }, 404);
+    }
+    const body = req.method === "POST" ? await req.json().catch(() => ({})) : {};
+    // Kode galat mengikuti dokumen WaveGames: 401 token hilang, 233 token tidak sah,
+    // 404 (userInfo) atau 422 (submitFlow) pengguna tidak ada.
+    const token = tokenDari(req, url, body);
+    if (!token) return balas({ success: false, message: "Authorization token is required." }, 401);
+    const uid = uidDariJwt(token);
+    if (!uid) return balas({ success: false, message: "Invalid or missing user information in the token." }, 233);
+    const kodeTakAda = isUserInfo ? 404 : 422;
+
+    const { saldo, nama, foto, ada } = await profil(uid, token);
+    if (!ada) return balas({ success: false, message: "User not found" }, kodeTakAda);
+
+    if (isUserInfo) {
+      return balas({
+        success: true,
+        message: "User info fetched successfully",
+        data: { id: uid, balance: saldo, name: nama, profilePicture: foto },
+      });
+    }
+
+    if (req.method !== "POST") return balas({ success: false, message: "Gunakan POST" }, 422);
+    if (!body.betAmount) return balas({ success: false, message: "Please Provide betAmount." }, 422);
+    if (!body.type) return balas({ success: false, message: "Please Provide type." }, 422);
+    const jumlah = Math.max(0, Math.trunc(Number(body.betAmount)));
+    const jenis = Math.trunc(Number(body.type));
+    if (!Number.isFinite(jumlah) || (jenis !== 1 && jenis !== 2)) {
+      return balas({ success: false, message: "Invalid request body" }, 422);
+    }
+    const saldoBaru = jenis === 1 ? saldo - jumlah : saldo + jumlah;
+    if (jenis === 1 && saldoBaru < 0) {
+      return balas({ success: false, message: "Insufficient balance" }, 422);
+    }
+    const ok = await tulisSaldo(uid, saldoBaru, token);
+    if (!ok) return balas({ success: false, message: "Wallet rejected the update" }, 422);
+    return balas({
+      success: true,
+      message: "success",
+      data: { id: uid, balance: Math.max(0, saldoBaru), name: nama, profilePicture: foto },
+    });
+  },
+};
