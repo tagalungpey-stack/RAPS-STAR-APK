@@ -1,5 +1,5 @@
 Pembaruan RAPS STAR:
-• Layar game sekarang dibuka di jendela sendiri, bukan di dalam layar aplikasi. Ini memperbaiki layar kosong yang hanya bersuara, karena WebView baru melukis gambar dengan benar di jendela Activity.
-• Tombol Tutup, Muat ulang, Cadangan, dan Browser ada di jendela game itu, selalu terlihat.
-• Kalau gambar game tetap kosong, aplikasi otomatis memindahkan gambar ke jalur tanpa GPU sekali, lalu memuat ulang.
-• Dompet game tetap tersambung: taruhan memotong coin akun, kemenangan masuk ke coin yang sama.
+• Game sekarang bisa dimainkan: halaman game tidak lagi berhenti di "Connection problem". Server WaveGames kadang butuh sampai 15 detik untuk menjawab data organisasi, sedangkan halaman game memutus sambungan setelah 10 detik. Aplikasi sekarang menjawab data itu sendiri dari salinan yang disimpan di HP, lalu memperbaruinya di latar belakang.
+• Saldo dompet dibaca lebih dulu saat game dibuka, jadi halaman game langsung menerima saldo tanpa menunggu.
+• Kalau dompet belum siap, halaman game menerima jawaban jelas dalam 6 detik, bukan pesan "Connection problem".
+• Layar game tetap di jendela sendiri dengan tombol Tutup, Muat ulang, Cadangan, dan Browser.
