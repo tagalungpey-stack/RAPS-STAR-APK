@@ -1,20 +1,5 @@
 {
   "status": "ok",
   "versi_baru": "1.2.3",
-  "patch": [
-    {
-      "dari": "1.2.2",
-      "ke": "1.2.3",
-      "arm64": {
-        "file": "arm64-1.2.2-1.2.3.bin",
-        "ukuran": 4505166,
-        "sha256": "61f05c59c8bf84d93271eb6156f13bb3d79f5c1973c94048b9ae7e8c9019aa6d"
-      },
-      "armv7": {
-        "file": "armv7-1.2.2-1.2.3.bin",
-        "ukuran": 4494195,
-        "sha256": "68a3756fb9807f45818a2fd76aa369c9db1d13314a03680f305ceb22fab9f1a2"
-      }
-    }
-  ]
+  "patch": []
 }
