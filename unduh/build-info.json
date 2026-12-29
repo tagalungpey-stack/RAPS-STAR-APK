@@ -1,21 +1,21 @@
 {
   "status": "ok",
   "versi": "1.2.3",
-  "catatan": "Pembaruan RAPS STAR:\n• Store punya kategori baru ID Unik berisi piringan ID Level 1 sampai 9.\n• Level 4, 6, 7, dan 9 tampil sebagai animasi SVGA. Level lain tampil sebagai piringan berputar dengan nomor levelnya.\n• Harga 700 sampai 1.500 coin untuk 30 hari.",
-  "ukuran_apk": 62998555,
-  "sha256_apk": "61f05c59c8bf84d93271eb6156f13bb3d79f5c1973c94048b9ae7e8c9019aa6d",
+  "catatan": "Pembaruan RAPS STAR:\n• Suara room tidak lagi hilang sendiri: sambungan yang putus karena sinyal, pindah jaringan, atau layar mati sekarang dibangun ulang otomatis dalam beberapa detik.\n• Suara tetap tersambung walau layar HP mati atau aplikasi ditinggal, karena room memakai layanan latar depan.\n• Mikrofon yang baru diizinkan langsung terpasang tanpa memutus suara orang lain.\n• Status di room sekarang jujur: \"Suara tersambung · N orang\" atau \"Menyambungkan ulang suara…\".",
+  "ukuran_apk": 63002521,
+  "sha256_apk": "83e5463492c50ab275d068cb59a4769ea09005e14cf104ae4ceab8c376163acc",
   "abis": {
     "arm64": {
-      "ukuran": 62998555,
-      "sha256": "61f05c59c8bf84d93271eb6156f13bb3d79f5c1973c94048b9ae7e8c9019aa6d"
+      "ukuran": 63002521,
+      "sha256": "83e5463492c50ab275d068cb59a4769ea09005e14cf104ae4ceab8c376163acc"
     },
     "armv7": {
-      "ukuran": 59692567,
-      "sha256": "68a3756fb9807f45818a2fd76aa369c9db1d13314a03680f305ceb22fab9f1a2"
+      "ukuran": 59696533,
+      "sha256": "5b7b079751523316623f6c100207191e6616511f7c4d3a72ea2bc9480a7c8030"
     },
     "universal": {
-      "ukuran": 95880633,
-      "sha256": "d3cb49ab05ff0316d72e156edd90fda8b93acc67a87be73d8898b1e58995391d"
+      "ukuran": 95884607,
+      "sha256": "b312129503cd2a7daa48764f8c81eff7612bea489c0a0fc91988873f99018af6"
     }
   }
 }
