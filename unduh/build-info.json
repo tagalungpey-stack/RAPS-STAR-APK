@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.3.0",
-  "catatan": "Pembaruan RAPS STAR:\n• Kendali game sekarang tombol asli di atas layar: Tutup, Muat ulang, Cadangan, Browser. Tombol ini selalu terlihat walaupun gambar game kosong.\n• Layar gelap yang masih bersuara ditangani otomatis: aplikasi mengukur gambar yang benar-benar dilukis, lalu memindahkan gambar ke jalur tanpa GPU dan memuat ulang sekali.\n• Tombol Tampilan cadangan / Tampilan normal bisa dipakai sendiri kapan saja, tanpa pasang ulang aplikasi.\n• Game tetap penuh layar tanpa skala, dan akselerasi gambar dinyalakan lewat manifes aplikasi.",
-  "ukuran_apk": 63018857,
-  "sha256_apk": "204c70b5e78a2ddc1c30f2875d1aeb438cc0b3dc75260dcf04007831f4102d0b",
+  "versi": "1.3.1",
+  "catatan": "Pembaruan RAPS STAR:\n• Layar game sekarang dibuka di jendela sendiri, bukan di dalam layar aplikasi. Ini memperbaiki layar kosong yang hanya bersuara, karena WebView baru melukis gambar dengan benar di jendela Activity.\n• Tombol Tutup, Muat ulang, Cadangan, dan Browser ada di jendela game itu, selalu terlihat.\n• Kalau gambar game tetap kosong, aplikasi otomatis memindahkan gambar ke jalur tanpa GPU sekali, lalu memuat ulang.\n• Dompet game tetap tersambung: taruhan memotong coin akun, kemenangan masuk ke coin yang sama.",
+  "ukuran_apk": 63018135,
+  "sha256_apk": "8054971dfa3c6312a4ac879c73233f1c6be1cb5d2a188ababf85a71cafc3e4cb",
   "abis": {
     "arm64": {
-      "ukuran": 63018857,
-      "sha256": "204c70b5e78a2ddc1c30f2875d1aeb438cc0b3dc75260dcf04007831f4102d0b"
+      "ukuran": 63018135,
+      "sha256": "8054971dfa3c6312a4ac879c73233f1c6be1cb5d2a188ababf85a71cafc3e4cb"
     },
     "armv7": {
-      "ukuran": 59712860,
-      "sha256": "22dd1316c2870fef13b77a305dd9f5d498b7ffa3a7da8b93cb591dcb189a1d0a"
+      "ukuran": 59712144,
+      "sha256": "756b6d2a3c381675c563bbf75927979147871aae85bbdb23c58b7b13e999ca9c"
     },
     "universal": {
-      "ukuran": 95900945,
-      "sha256": "7be1bb8a87398413cbc6ab039efb1a477783407df8ed53b2d2fa7e20afaab8f6"
+      "ukuran": 95900226,
+      "sha256": "f190dd254859482f412ef403db99ab1cff43984155874e826df54fc2495eef73"
     }
   }
 }
