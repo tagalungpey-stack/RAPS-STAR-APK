@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.2.8",
-  "catatan": "Pembaruan RAPS STAR:\n• Game WaveGames tidak lagi gelap: layar game sekarang penuh dan tidak diskalakan, jadi isinya tergambar di semua HP.\n• Tombol Tutup, Muat ulang, dan Buka di browser selalu terlihat di atas game, jadi layar tidak pernah buntu.\n• Game dimuat lebih stabil di sinyal lemah karena berkas game boleh memakai cache.\n• Saklar Aktifkan/Tahan game di panel sudah bisa disimpan (tidak lagi \"Permission denied\").",
-  "ukuran_apk": 63018851,
-  "sha256_apk": "12bfa32536cb687470ce8727cafb9afe0304cd1d0c8da9df3fe32f06cbcd7c21",
+  "versi": "1.3.0",
+  "catatan": "Pembaruan RAPS STAR:\n• Kendali game sekarang tombol asli di atas layar: Tutup, Muat ulang, Cadangan, Browser. Tombol ini selalu terlihat walaupun gambar game kosong.\n• Layar gelap yang masih bersuara ditangani otomatis: aplikasi mengukur gambar yang benar-benar dilukis, lalu memindahkan gambar ke jalur tanpa GPU dan memuat ulang sekali.\n• Tombol Tampilan cadangan / Tampilan normal bisa dipakai sendiri kapan saja, tanpa pasang ulang aplikasi.\n• Game tetap penuh layar tanpa skala, dan akselerasi gambar dinyalakan lewat manifes aplikasi.",
+  "ukuran_apk": 63018857,
+  "sha256_apk": "204c70b5e78a2ddc1c30f2875d1aeb438cc0b3dc75260dcf04007831f4102d0b",
   "abis": {
     "arm64": {
-      "ukuran": 63018851,
-      "sha256": "12bfa32536cb687470ce8727cafb9afe0304cd1d0c8da9df3fe32f06cbcd7c21"
+      "ukuran": 63018857,
+      "sha256": "204c70b5e78a2ddc1c30f2875d1aeb438cc0b3dc75260dcf04007831f4102d0b"
     },
     "armv7": {
-      "ukuran": 59712853,
-      "sha256": "5acf241691df7175a5d44de8ec9f29b014fee3a58776977559b39bddbf8fba1e"
+      "ukuran": 59712860,
+      "sha256": "22dd1316c2870fef13b77a305dd9f5d498b7ffa3a7da8b93cb591dcb189a1d0a"
     },
     "universal": {
-      "ukuran": 95900934,
-      "sha256": "e586237d632785bc800a75fd4d5fdb69b522f96f5ed5f2349e9813f84aaa352a"
+      "ukuran": 95900945,
+      "sha256": "7be1bb8a87398413cbc6ab039efb1a477783407df8ed53b2d2fa7e20afaab8f6"
     }
   }
 }
