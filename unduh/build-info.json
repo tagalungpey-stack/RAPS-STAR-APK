@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.3.2",
+  "versi": "1.3.3",
   "catatan": "Pembaruan RAPS STAR:\n• Game sekarang bisa dimainkan: halaman game tidak lagi berhenti di \"Connection problem\". Server WaveGames kadang butuh sampai 15 detik untuk menjawab data organisasi, sedangkan halaman game memutus sambungan setelah 10 detik. Aplikasi sekarang menjawab data itu sendiri dari salinan yang disimpan di HP, lalu memperbaruinya di latar belakang.\n• Saldo dompet dibaca lebih dulu saat game dibuka, jadi halaman game langsung menerima saldo tanpa menunggu.\n• Kalau dompet belum siap, halaman game menerima jawaban jelas dalam 6 detik, bukan pesan \"Connection problem\".\n• Layar game tetap di jendela sendiri dengan tombol Tutup, Muat ulang, Cadangan, dan Browser.",
-  "ukuran_apk": 63020435,
-  "sha256_apk": "fd087339e889b3f782b95cdbc76b81b39e6330a4f4ceb318dd2d960a3c52f3c0",
+  "ukuran_apk": 63023846,
+  "sha256_apk": "b517f654b780fc82c45182b8b46a2abcf48fa93e1321bb0275f3ee4f7b13e224",
   "abis": {
     "arm64": {
-      "ukuran": 63020435,
-      "sha256": "fd087339e889b3f782b95cdbc76b81b39e6330a4f4ceb318dd2d960a3c52f3c0"
+      "ukuran": 63023846,
+      "sha256": "b517f654b780fc82c45182b8b46a2abcf48fa93e1321bb0275f3ee4f7b13e224"
     },
     "armv7": {
-      "ukuran": 59714453,
-      "sha256": "d9434eaaab9253a06e1f6ddc82808add1492f87ddaf398036c16b08bf8d7cad4"
+      "ukuran": 59717850,
+      "sha256": "798f016c14fe39e797e978f93808caa452f1425ab78f55b7e4f597fd80c2001d"
     },
     "universal": {
-      "ukuran": 95902507,
-      "sha256": "df7ddb4c71bc5116856db77d1f260f75f9b9d5bfbfda4e4c43b41e3811622137"
+      "ukuran": 95905929,
+      "sha256": "6368192621e6f72898e96e8c52fac4afc1797765c21dd69b2df006c47abe05d4"
     }
   }
 }
