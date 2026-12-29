@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "versi_baru": "1.2.8",
+  "versi_baru": "1.3.0",
   "patch": [
     {
-      "dari": "1.2.7",
-      "ke": "1.2.8",
+      "dari": "1.2.8",
+      "ke": "1.3.0",
       "arm64": {
-        "file": "arm64-1.2.7-1.2.8.bin",
-        "ukuran": 4628207,
-        "sha256": "12bfa32536cb687470ce8727cafb9afe0304cd1d0c8da9df3fe32f06cbcd7c21"
+        "file": "arm64-1.2.8-1.3.0.bin",
+        "ukuran": 4624470,
+        "sha256": "204c70b5e78a2ddc1c30f2875d1aeb438cc0b3dc75260dcf04007831f4102d0b"
       },
       "armv7": {
-        "file": "armv7-1.2.7-1.2.8.bin",
-        "ukuran": 4629308,
-        "sha256": "5acf241691df7175a5d44de8ec9f29b014fee3a58776977559b39bddbf8fba1e"
+        "file": "armv7-1.2.8-1.3.0.bin",
+        "ukuran": 4624901,
+        "sha256": "22dd1316c2870fef13b77a305dd9f5d498b7ffa3a7da8b93cb591dcb189a1d0a"
       }
     }
   ]
