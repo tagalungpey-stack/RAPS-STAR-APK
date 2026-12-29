@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.2.7",
+  "versi": "1.2.8",
   "catatan": "Pembaruan RAPS STAR:\n• Game WaveGames tidak lagi gelap: layar game sekarang penuh dan tidak diskalakan, jadi isinya tergambar di semua HP.\n• Tombol Tutup, Muat ulang, dan Buka di browser selalu terlihat di atas game, jadi layar tidak pernah buntu.\n• Game dimuat lebih stabil di sinyal lemah karena berkas game boleh memakai cache.\n• Saklar Aktifkan/Tahan game di panel sudah bisa disimpan (tidak lagi \"Permission denied\").",
-  "ukuran_apk": 63006147,
-  "sha256_apk": "6fc41df448ed886f9a2197a01b363558be9f19f4980227994b1773b5725ed049",
+  "ukuran_apk": 63018851,
+  "sha256_apk": "12bfa32536cb687470ce8727cafb9afe0304cd1d0c8da9df3fe32f06cbcd7c21",
   "abis": {
     "arm64": {
-      "ukuran": 63006147,
-      "sha256": "6fc41df448ed886f9a2197a01b363558be9f19f4980227994b1773b5725ed049"
+      "ukuran": 63018851,
+      "sha256": "12bfa32536cb687470ce8727cafb9afe0304cd1d0c8da9df3fe32f06cbcd7c21"
     },
     "armv7": {
-      "ukuran": 59700159,
-      "sha256": "f07c43cbd17aeaa0eba30c111fadfa05efc2042cd0eb6bd74c5604dd86ee733e"
+      "ukuran": 59712853,
+      "sha256": "5acf241691df7175a5d44de8ec9f29b014fee3a58776977559b39bddbf8fba1e"
     },
     "universal": {
-      "ukuran": 95888236,
-      "sha256": "bd727fae973868d7271c3455b080db1f0feb70b9c244c87e68cbf8daa16d83d7"
+      "ukuran": 95900934,
+      "sha256": "e586237d632785bc800a75fd4d5fdb69b522f96f5ed5f2349e9813f84aaa352a"
     }
   }
 }
