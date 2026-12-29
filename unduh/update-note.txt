@@ -1,5 +1,5 @@
 Pembaruan RAPS STAR:
-• Kendali game sekarang tombol asli di atas layar: Tutup, Muat ulang, Cadangan, Browser. Tombol ini selalu terlihat walaupun gambar game kosong.
-• Layar gelap yang masih bersuara ditangani otomatis: aplikasi mengukur gambar yang benar-benar dilukis, lalu memindahkan gambar ke jalur tanpa GPU dan memuat ulang sekali.
-• Tombol Tampilan cadangan / Tampilan normal bisa dipakai sendiri kapan saja, tanpa pasang ulang aplikasi.
-• Game tetap penuh layar tanpa skala, dan akselerasi gambar dinyalakan lewat manifes aplikasi.
+• Layar game sekarang dibuka di jendela sendiri, bukan di dalam layar aplikasi. Ini memperbaiki layar kosong yang hanya bersuara, karena WebView baru melukis gambar dengan benar di jendela Activity.
+• Tombol Tutup, Muat ulang, Cadangan, dan Browser ada di jendela game itu, selalu terlihat.
+• Kalau gambar game tetap kosong, aplikasi otomatis memindahkan gambar ke jalur tanpa GPU sekali, lalu memuat ulang.
+• Dompet game tetap tersambung: taruhan memotong coin akun, kemenangan masuk ke coin yang sama.
