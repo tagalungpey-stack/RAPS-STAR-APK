@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "versi": "1.2.5",
-  "catatan": "Pembaruan RAPS STAR:\n• Suara room tidak lagi hilang sendiri: sambungan yang putus karena sinyal, pindah jaringan, atau layar mati sekarang dibangun ulang otomatis dalam beberapa detik.\n• Suara tetap tersambung walau layar HP mati atau aplikasi ditinggal, karena room memakai layanan latar depan.\n• Mikrofon yang baru diizinkan langsung terpasang tanpa memutus suara orang lain.\n• Status di room sekarang jujur: \"Suara tersambung · N orang\" atau \"Menyambungkan ulang suara…\".",
+  "catatan": "Pembaruan RAPS STAR:\n• 10 game WaveGames sekarang bisa dibuka dan dimainkan langsung dari Game Center.\n• Taruhan langsung memotong coin dompet akun, dan kemenangan menambah coin yang sama. Tidak ada saldo terpisah.\n• Dompet game dijawab aplikasi sendiri, jadi game tetap jalan walau server dompet luar belum aktif.\n• Gambar sampul 10 game memakai gambar asli dari WaveGames.\n• Panel developer: tombol Aktifkan game dan Tahan game untuk 10 game WaveGames.",
   "ukuran_apk": 63006027,
   "sha256_apk": "f1bafe3e0102b10845fcd99c3c5820d6927245aa86f4fbd87f17f1ef997b3586",
   "abis": {
