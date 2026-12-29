@@ -1,21 +1,21 @@
 {
   "status": "ok",
-  "versi": "1.2.4",
+  "versi": "1.2.5",
   "catatan": "Pembaruan RAPS STAR:\n• Suara room tidak lagi hilang sendiri: sambungan yang putus karena sinyal, pindah jaringan, atau layar mati sekarang dibangun ulang otomatis dalam beberapa detik.\n• Suara tetap tersambung walau layar HP mati atau aplikasi ditinggal, karena room memakai layanan latar depan.\n• Mikrofon yang baru diizinkan langsung terpasang tanpa memutus suara orang lain.\n• Status di room sekarang jujur: \"Suara tersambung · N orang\" atau \"Menyambungkan ulang suara…\".",
-  "ukuran_apk": 63002508,
-  "sha256_apk": "c8541dfc587194b799a6ce8c706919671222496ea4a912062a532ea91074d847",
+  "ukuran_apk": 63006027,
+  "sha256_apk": "f1bafe3e0102b10845fcd99c3c5820d6927245aa86f4fbd87f17f1ef997b3586",
   "abis": {
     "arm64": {
-      "ukuran": 63002508,
-      "sha256": "c8541dfc587194b799a6ce8c706919671222496ea4a912062a532ea91074d847"
+      "ukuran": 63006027,
+      "sha256": "f1bafe3e0102b10845fcd99c3c5820d6927245aa86f4fbd87f17f1ef997b3586"
     },
     "armv7": {
-      "ukuran": 59696509,
-      "sha256": "9171e78124aa2a35623ba4a0bc6ae99fef511af8468e662a4917ff6c65fb2b02"
+      "ukuran": 59700044,
+      "sha256": "0f2a235f8bb9e8c3ebd471a63942327ac6167a6a804526931297f575fade11c6"
     },
     "universal": {
-      "ukuran": 95884593,
-      "sha256": "a8be5d081063dd2f4b4da110d9d3d837559b3480a8c84a0af74ddf48b8e6dda5"
+      "ukuran": 95888111,
+      "sha256": "f687a22b948b1c2ef57ee33929d1c1f487820884000d5c5dd6813d7114ba9c9f"
     }
   }
 }
