@@ -1,0 +1,19 @@
+    // ---- Give: pindah coin antar akun (tambahan) ----
+    match /wallets/{uid} {
+      allow update: if signedIn()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['coins','exp','diperbarui'])
+        && request.resource.data.coins is number
+        && request.resource.data.coins >= resource.data.coins;
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['coins','diperbarui'])
+        && request.resource.data.coins is number;
+    }
+
+    match /giveLog/{id} {
+      allow read: if signedIn();
+      allow create: if signedIn()
+        && request.resource.data.dari == request.auth.uid
+        && request.resource.data.coins is number
+        && request.resource.data.coins > 0;
+      allow update, delete: if isAdmin();
+    }
